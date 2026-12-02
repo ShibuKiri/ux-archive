@@ -5,7 +5,11 @@
 .u-pt-24{ padding-top:var(--space-24); }
 .u-pt-32{ padding-top:var(--space-32); }
 .u-mb-8{ margin-bottom:var(--space-8); }
+.u-mb-16{ margin-bottom:var(--space-16); }
 .u-mb-24{ margin-bottom:var(--space-24); }
+.u-mb-32{ margin-bottom:var(--space-32); }
+.u-mb-48{ margin-bottom:var(--space-48); }
+.u-mb-64{ margin-bottom:var(--space-64); }
 
 /* Flex helpers */
 .u-flex{ display:flex; }
